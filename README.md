@@ -219,3 +219,7 @@ Team Axe · NASA Space Apps Challenge 2026 (Nov 14–15, 2026) · 10 - CLPS: Lun
 Independent participant project; NASA links and datasets cited for attribution without agency endorsement. Contact
 Internal Directory
 Copied to clipboard
+
+Priyajit( @priyajit) Closing Note 
+
+Working as a teammate on Team Axe for the 2026 NASA Space Apps Challenge was a great experience. Helping coordinate our workflow and build the 3D Lunar South Pole Mission Browser using Python, Flask, and Three.js taught me a lot about solving tough problems under a tight deadline. Huge thanks to my teammates, and the organizers!
