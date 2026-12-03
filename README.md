@@ -201,11 +201,17 @@ This has been one of the most amazing teams I have worked with. Everyone was col
 About the Team Lead
 Axe, you have been an amazing team lead. You showed great responsibility and effort, made sure everyone got to contribute their part, and ensured we had everything we needed for the project.
 
+priyajit (@priyajitpaul245)
+As this hackathon journey comes to an end, I'm grateful for everything it has taught me. From new challenges and countless discussions to teamwork and learning from mistakes, every moment was a valuable experience.
+
+I may not have known everything at the beginning, but I leave with new skills, meaningful connections, and a better understanding of what it takes to turn an idea into reality.
+
+Thank you to everyone who was part of this journey. The experience doesn't end here; it's just another step towards bigger things.
+
 One Suggestion
 Moving forward, it would be even better if we finalize every detail within the hackathon timeline.
 
-AX
-Axe (@axeon3)
+axe (@axeon3)
 Closing Note
 
 “Special thanks to my friends I did not know I had. To those we have and to those we have lost—this is for you. Thanks.” — Axe
